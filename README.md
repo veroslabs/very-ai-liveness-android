@@ -86,7 +86,7 @@ Details: `CHANGELOG.md`.
 
 ## Documentation
 
-**https://very.org/docs/liveness-sdk/android**
+**<https://very.org/docs/liveness-sdk/android>**
 
 ## Demo
 
